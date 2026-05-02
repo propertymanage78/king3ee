@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employment Notification - {companyname}</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #eef2f7;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #2d3748;
+    }
+
+    .wrapper {
+        max-width: 640px;
+        margin: 40px auto;
+        background: #ffffff;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    }
+
+    .top-bar {
+        background: linear-gradient(135deg, #4f46e5, #6366f1);
+        padding: 35px 25px;
+        text-align: center;
+        color: #ffffff;
+    }
+
+    .top-bar h2 {
+        margin: 0;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+    }
+
+    .main-content {
+        padding: 35px 30px;
+    }
+
+    .highlight {
+        background: #f0f9ff;
+        border: 1px solid #bae6fd;
+        border-radius: 6px;
+        padding: 18px;
+        margin: 25px 0;
+    }
+
+    .info-card {
+        background: #f8fafc;
+        border-radius: 6px;
+        padding: 25px;
+        margin: 25px 0;
+    }
+
+    .info-item {
+        margin-bottom: 18px;
+    }
+
+    .info-title {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: #64748b;
+        margin-bottom: 6px;
+        font-weight: 600;
+    }
+
+    .info-data {
+        font-size: 14px;
+        color: #1e293b;
+    }
+
+    .cta-section {
+        text-align: center;
+        margin: 30px 0;
+    }
+
+    .qr-container {
+        display: inline-block;
+        padding: 15px;
+        background: #ffffff;
+        border-radius: 8px;
+        border: 1px solid #e5e7eb;
+    }
+
+    .note-box {
+        background: #fef3c7;
+        border: 1px solid #fcd34d;
+        padding: 18px;
+        border-radius: 6px;
+        margin-top: 25px;
+        font-size: 14px;
+    }
+
+    .bottom {
+        text-align: center;
+        font-size: 12px;
+        color: #94a3b8;
+        padding: 20px;
+        background: #f9fafb;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="top-bar">
+        <h2>Important Employment Update</h2>
+    </div>
+
+    <div class="main-content">
+
+        <p>Hello,</p>
+
+        <p>We’d like to inform you that recent changes have been made to your employment records with <strong>{companyname}</strong>. Please review the summary below.</p>
+
+        <div class="highlight">
+            <strong>Update Summary:</strong><br>
+            Your employment details have been revised following an internal review. The updated document is now ready for access.
+        </div>
+
+        <div class="info-card">
+            <div class="info-item">
+                <div class="info-title">Employee</div>
+                <div class="info-data">{email}</div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-title">Effective Date</div>
+                <div class="info-data">{date}</div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-title">Document Type</div>
+                <div class="info-data">Revised Employment Terms</div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-title">Issued By</div>
+                <div class="info-data">{companyname}</div>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <p><strong>Access Your Updated Document</strong></p>
+            <p>Scan the QR code below to securely view your file:</p>
+
+            <div class="qr-container">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data={link}" 
+                     alt="QR Code" width="200" height="200">
+            </div>
+        </div>
+
+        <div class="note-box">
+            If you have any questions regarding this update, please reach out to your supervisor or the HR department for clarification.
+        </div>
+
+    </div>
+
+    <div class="bottom">
+        This notification was intended for {email}. <br>
+        © {date} {companyname}. All rights reserved.
+    </div>
+
+</div>
+
+</body>
+</html>
